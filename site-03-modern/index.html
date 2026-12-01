@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CV Website 03 - Creative - CV Website</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="dot"></div>
+      <div>
+        <h1>CV Website 03 - Creative</h1>
+        <p>Editable CV + Download PDF</p>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <button id="downloadBtn">Download PDF</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="panel">
+      <h2>Edit Your Details</h2>
+
+      <label>Full Name</label>
+      <input id="nameInput" type="text" value="Your Name Here"/>
+
+      <label>Job Title</label>
+      <input id="titleInput" type="text" value="Web Designer"/>
+
+      <label>Email</label>
+      <input id="emailInput" type="text" value="your@email.com"/>
+
+      <label>Phone</label>
+      <input id="phoneInput" type="text" value="+94 77 000 0000"/>
+
+      <label>Location</label>
+      <input id="locationInput" type="text" value="Sri Lanka"/>
+
+      <label>Website</label>
+      <input id="websiteInput" type="text" value="yourwebsite.com"/>
+
+      <label>Profile Summary</label>
+      <textarea id="summaryInput" rows="4">Creative web designer with strong UI/UX skills and modern responsive web development knowledge.</textarea>
+
+      <label>Skills (comma separated)</label>
+      <textarea id="skillsInput" rows="3">HTML, CSS, JavaScript, UI/UX, Figma, Responsive Design</textarea>
+
+      <label>Experience</label>
+      <textarea id="expInput" rows="5">Web Designer - Creative Studio (2022 - Present)
+- Designed landing pages
+- Built responsive websites
+
+Freelancer - Fiverr (2020 - 2022)
+- Delivered 50+ CV/portfolio designs</textarea>
+
+      <label>Education</label>
+      <textarea id="eduInput" rows="4">Diploma in Web Design - Sample Institute (2021)
+Certificate in Front-End Development (2022)</textarea>
+
+      <hr/>
+
+      <h2>Theme Colors</h2>
+
+      <label>Accent Color</label>
+      <input id="accentInput" type="color" value="#a855f7"/>
+
+      <label>Background Color</label>
+      <input id="bgInput" type="color" value="#ffffff"/>
+
+      <label>Text Color</label>
+      <input id="textInput" type="color" value="#111827"/>
+
+      <button class="reset" id="resetBtn">Reset Colors</button>
+
+      <p class="tip">Tip: After editing, click <b>Download PDF</b>.</p>
+    </aside>
+
+    <section class="preview">
+      <div class="paper" id="cv">
+        <div class="cv-header">
+          <div>
+            <h1 id="cvName">Your Name Here</h1>
+            <h2 id="cvTitle">Web Designer</h2>
+          </div>
+
+          <div class="contact">
+            <p id="cvEmail">your@email.com</p>
+            <p id="cvPhone">+94 77 000 0000</p>
+            <p id="cvLocation">Sri Lanka</p>
+            <p id="cvWebsite">yourwebsite.com</p>
+          </div>
+        </div>
+
+        <div class="cv-body">
+          <div class="left">
+            <h3>Profile</h3>
+            <p id="cvSummary">
+              Creative web designer with strong UI/UX skills and modern responsive web development knowledge.
+            </p>
+
+            <h3>Skills</h3>
+            <ul id="cvSkills"></ul>
+          </div>
+
+          <div class="right">
+            <h3>Experience</h3>
+            <div class="block" id="cvExp"></div>
+
+            <h3>Education</h3>
+            <div class="block" id="cvEdu"></div>
+          </div>
+        </div>
+
+        <div class="footer">
+          <p>References available upon request</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
